@@ -63,7 +63,7 @@ button { background: none; border: 0; cursor: pointer; }
 
 .button { display: inline-block; padding: 0.4rem 0.9rem; border: 1.5px solid var(--ink); font-size: 0.875rem; font-weight: 700; cursor: pointer; background: #fff; }
 .button:hover { background: var(--field); }
-.quiet { font-size: 0.875rem; text-decoration: underline; text-underline-offset: 0.25em; text-decoration-color: #9a9da8; cursor: pointer; padding: 0.25rem 0; }
+.quiet { color: inherit; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 0.25em; text-decoration-color: #9a9da8; cursor: pointer; padding: 0.25rem 0; }
 .quiet:hover { text-decoration-color: currentColor; }
 .primary { background: var(--ink); color: #fff; font-weight: 700; padding: 0.7rem 1.5rem; white-space: nowrap; }
 .primary:hover { background: #3a3a42; }

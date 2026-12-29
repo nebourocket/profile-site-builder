@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>プロフィールサイトの作り方と公開方法 | はじめまして</title>
+    <meta name="description" content="プロフィールサイトに載せる内容、書き方のこつ、無料で公開する手順、Google検索に載せる方法を順番に説明します。HTMLの知識は要りません。" />
+    <link rel="canonical" href="https://profile-site-builder.vercel.app/guide/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="はじめまして" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:url" content="https://profile-site-builder.vercel.app/guide/" />
+    <meta property="og:title" content="プロフィールサイトの作り方と公開方法" />
+    <meta property="og:description" content="載せる内容、書き方のこつ、無料で公開する手順、Google検索に載せる方法。" />
+    <meta property="og:image" content="https://profile-site-builder.vercel.app/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" />
+    <link rel="stylesheet" href="/src/guide.css" />
+  </head>
+  <body>
+    <header><a href="../">はじめまして</a></header>
+    <main>
+      <h1>プロフィールサイトの作り方と公開方法</h1>
+      <p>「はじめまして」を使って、自分のプロフィールサイトを作り、インターネットに公開するまでの手順です。HTMLの知識は要りません。</p>
+      <p><a class="start" href="../">プロフィールサイトを作る</a></p>
+
+      <h2>載せる内容を決める</h2>
+      <p>最初に、誰に見てほしいサイトかを決めます。相手によって、先に見せるものが変わります。</p>
+      <ul>
+        <li><strong>仕事を頼んでくれる人</strong>なら、できること、作品、連絡先。</li>
+        <li><strong>就職や転職の相手</strong>なら、経歴と、担当した範囲が分かる作品。</li>
+        <li><strong>イベントやSNSで知り合った人</strong>なら、自己紹介とリンク集。</li>
+      </ul>
+      <p>名前のほかはすべて任意です。空の項目は、見出しごとサイトに出ません。</p>
+
+      <h2>入力してデザインを選ぶ</h2>
+      <ol>
+        <li>名前と肩書きを入れます。肩書きは「デザイナー」だけより、「木工作家・家具デザイナー」のように、何をする人かが分かる言葉にします。</li>
+        <li>自己紹介は、いましていることから書きます。2、3文で足ります。</li>
+        <li>作品には、題名だけでなく、工夫した点や結果を1文添えます。</li>
+        <li>デザインを「名刺」「縦組み」「ポスター」から選び、色を決めます。右側のプレビューに、すぐ反映されます。</li>
+      </ol>
+      <p>入力した内容は使っているブラウザに保存され、サーバーには送られません。別の端末で続けるときは「データを保存」でファイルに残し、移した先で読み込みます。</p>
+
+      <h2>無料で公開する</h2>
+      <p>「サイトを書き出す」を押すと、<code>index.html</code>というファイルが1つできます。写真もこの中に入っています。これを公開サービスに置くと、誰でも見られるサイトになります。</p>
+      <h3>Netlify Dropを使う</h3>
+      <p><code>index.html</code>を新しいフォルダに入れ、<a href="https://app.netlify.com/drop" rel="noopener">Netlify Drop</a>のページへフォルダごとドラッグします。</p>
+      <h3>GitHub Pagesを使う</h3>
+      <p>GitHubに公開リポジトリを作って<code>index.html</code>を置き、SettingsのPagesで公開するブランチを選びます。</p>
+      <p>公開したサイトは誰でも見られます。住所や電話番号など、知らない人に見せたくないものは載せないでください。</p>
+
+      <h2>Google検索に載せる</h2>
+      <p>書き出したサイトには、検索結果に使われる題名と説明文が、名前、肩書き、自己紹介から自動で入ります。公開したあとに、次のことをすると見つけてもらいやすくなります。</p>
+      <ol>
+        <li><a href="https://search.google.com/search-console" rel="noopener">Google Search Console</a>に公開したURLを登録し、「URL検査」からインデックス登録をリクエストします。</li>
+        <li>SNSやブログのプロフィール欄に、サイトへのリンクを載せます。</li>
+        <li>自己紹介に、活動名、専門、地域など、探す人が入力しそうな言葉を自然に入れます。</li>
+      </ol>
+      <p>載るまでには数日から数週間かかることがあり、必ず載るとは限りません。</p>
+
+      <h2>内容を直す</h2>
+      <p>同じブラウザで「はじめまして」を開くと、前回の内容が残っています。直してからもう一度書き出し、公開先の<code>index.html</code>を置き換えてください。</p>
+      <p><a class="start" href="../">プロフィールサイトを作る</a></p>
+    </main>
+  </body>
+</html>

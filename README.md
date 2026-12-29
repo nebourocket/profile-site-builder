@@ -26,6 +26,10 @@ npm run dev
 
 `dist/` は静的ファイルだけなので、どの静的ホスティングにも置けます。
 
+## 検索エンジン向けの設定
+
+公開URLは `index.html`、`guide/index.html`、`public/robots.txt`、`public/sitemap.xml` に書いてあります。別のURLで公開するときは、すべて置き換えてください。
+
 ## 構成
 
 - `src/lib/profile.ts`: データの型、保存、読み込んだデータの検証

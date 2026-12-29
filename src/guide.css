@@ -1,0 +1,20 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', sans-serif; color: #1b1b1f; background: #f5b400; line-height: 1.9; }
+header { padding: 1.25rem 2rem; }
+header a { font-size: 1.25rem; font-weight: 900; color: inherit; text-decoration: none; }
+main { background: #fff; max-width: 48rem; margin: 0 auto 4rem; padding: 3.5rem 4rem 4.5rem; }
+h1 { font-size: 2.25rem; font-weight: 900; line-height: 1.35; margin-bottom: 1.25rem; word-break: auto-phrase; text-wrap: balance; }
+h2 { font-size: 1.5rem; line-height: 1.4; margin: 3.25rem 0 0.75rem; }
+h3 { font-size: 1.0625rem; margin: 1.5rem 0 0.25rem; }
+p + p, ul, ol, ul + p, ol + p { margin-top: 1rem; }
+ul, ol { padding-left: 1.5rem; display: grid; gap: 0.5rem; }
+a { color: #1a5fd0; text-underline-offset: 0.2em; }
+code { font-family: ui-monospace, monospace; font-size: 0.9375em; }
+.start { display: inline-block; background: #1b1b1f; color: #fff; font-weight: 700; text-decoration: none; padding: 0.7rem 1.5rem; }
+.start:hover { background: #3a3a42; }
+:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 2px; }
+@media (max-width: 48rem) {
+  header { padding: 0.9rem 1.25rem; }
+  main { margin-bottom: 0; padding: 2.25rem 1.25rem 3.5rem; }
+  h1 { font-size: 1.75rem; }
+}

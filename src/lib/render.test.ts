@@ -38,9 +38,15 @@ describe('renderSite', () => {
       links: [{ id: '1', label: evil, url: 'https://example.com/"onclick="x' }],
       email: evil,
     }))
-    expect(d.querySelectorAll('script,img,[onerror],[onclick]')).toHaveLength(0)
+    expect(d.querySelectorAll('script:not([type="application/ld+json"]),img,[onerror],[onclick]')).toHaveLength(0)
     expect(d.querySelector('h1')?.textContent).toBe(evil)
     expect([...d.querySelectorAll('a')].every((a) => a.protocol === 'https:')).toBe(true)
+  })
+  it('検索エンジン向けの情報から抜け出せない', () => {
+    const evil = '</script><script>alert(1)</script><!--'
+    const d = dom(renderSite({ ...emptyProfile(), name: evil, bio: evil, links: [{ id: '1', label: 'a', url: 'example.com/me' }, { id: '2', label: 'b', url: 'javascript:alert(1)' }] }))
+    expect(d.scripts).toHaveLength(1)
+    expect(JSON.parse(d.scripts[0].text).mainEntity).toMatchObject({ name: evil, description: evil, sameAs: ['https://example.com/me'] })
   })
   it('空の項目は見出しごと出さない', () => {
     expect(dom(renderSite({ ...emptyProfile(), name: '山田' })).querySelectorAll('main,section')).toHaveLength(0)

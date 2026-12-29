@@ -75,6 +75,7 @@ export default function App() {
             <input id="import" type="file" accept=".json,application/json" className="visually-hidden" onChange={(e) => { void importData(e.target.files?.[0]); e.target.value = '' }} />
             <label htmlFor="import" className="quiet">データを読み込む</label>
             {filled && <button type="button" className="quiet" onClick={() => replaceWith(emptyProfile(), '入力した内容をすべて消しますか? 元には戻せません。')}>すべて消す</button>}
+            <a href="./guide/" className="quiet">作り方と公開方法</a>
           </div>
         </header>
         <Editor profile={profile} update={update} />
@@ -102,7 +103,7 @@ export default function App() {
           <li><strong>Netlify Drop</strong>: index.html をフォルダに入れ、<a href="https://app.netlify.com/drop" target="_blank" rel="noopener">Netlify Dropのページ</a>にフォルダごとドラッグします。</li>
           <li><strong>GitHub Pages</strong>: 公開レポジトリに index.html を置き、Settings の Pages で公開するブランチを選びます。</li>
         </ul>
-        <p>内容を直したら、もう一度書き出して置き換えてください。</p>
+        <p>内容を直したら、もう一度書き出して置き換えてください。Google検索に載せる手順は<a href="./guide/" target="_blank">作り方と公開方法</a>にあります。</p>
         <form method="dialog"><button className="primary">閉じる</button></form>
       </dialog>
     </div>

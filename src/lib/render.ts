@@ -59,6 +59,19 @@ export function renderSite(profile: Profile): string {
   const title = [name, profile.role.trim()].filter(Boolean).join(' | ')
   const description = (profile.bio.trim() || title).replace(/\s+/g, ' ').slice(0, 120)
 
+  // 検索エンジンに、誰のページかを伝える。< を置き換えて </script> で抜け出せないようにする
+  const jsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    mainEntity: {
+      '@type': 'Person',
+      name,
+      jobTitle: profile.role.trim() || undefined,
+      description: profile.bio.trim() || undefined,
+      sameAs: profile.links.map((l) => safeUrl(l.url)).filter(Boolean),
+    },
+  }).replace(/</g, '\\u003c')
+
   return `<!doctype html>
 <html lang="ja">
 <head>
@@ -69,6 +82,8 @@ export function renderSite(profile: Profile): string {
 <meta property="og:title" content="${e(title)}">
 <meta property="og:description" content="${e(description)}">
 <meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">${jsonLd}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${escapeHtml(FONT_URLS[template])}">
 <style>
