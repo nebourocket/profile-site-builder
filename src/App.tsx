@@ -62,7 +62,7 @@ export default function App() {
 
   return (
     <div className="app" data-tab={tab} style={{ '--accent': profile.accent, '--on-accent': textOn(profile.accent) } as React.CSSProperties}>
-      <div className="panel">
+      <main className="panel">
         <header className="top">
           <h1>はじめまして</h1>
           <p>入力した内容が、そのままプロフィールサイトになります。</p>
@@ -79,11 +79,11 @@ export default function App() {
           </div>
         </header>
         <Editor profile={profile} update={update} />
-      </div>
-
-      <main className="stage">
-        <Preview html={html} />
       </main>
+
+      <section className="stage" aria-label="プレビュー">
+        <Preview html={html} />
+      </section>
 
       <footer className="bar">
         <div className="tabs">

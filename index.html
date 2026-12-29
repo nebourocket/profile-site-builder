@@ -19,7 +19,9 @@
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" />
+    <!-- 書体の読み込みを待たずに文字を表示する -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" /></noscript>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,11 +38,11 @@
   </head>
   <body>
     <!-- 読み込み中と、JavaScriptを動かさない検索エンジン向け。起動するとアプリに置き換わる -->
-    <div id="root"><div class="app" style="--accent: #f5b400; --on-accent: #1b1b1f"><div class="panel"><header class="top">
+    <div id="root"><div class="app" style="--accent: #f5b400; --on-accent: #1b1b1f"><main class="panel"><header class="top">
       <h1>はじめまして</h1>
       <p>入力した内容が、そのままプロフィールサイトになります。</p>
       <p><a class="quiet" href="./guide/">プロフィールサイトの作り方と公開方法</a></p>
-    </header></div></div></div>
+    </header></main></div></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
